@@ -1,0 +1,30 @@
+import { PGlite } from '@electric-sql/pglite'; import { readFileSync } from 'node:fs'; import assert from 'node:assert/strict'; import { createHash } from 'node:crypto';
+import { run, cover, youtubeId } from '../api/_core.js';
+const db = new PGlite(); const ddl = readFileSync(new URL('../db/schema.sql', import.meta.url), 'utf8'); await db.exec(ddl); await db.exec(ddl);
+const q = async (t, p) => (await db.query(t, p)).rows; const u = (n) => ({ id: `00000000-0000-4000-8000-00000000000${n}`, name: 'عضو ' + n, email: n + '@x.co' });
+const A = u(1), S = u(2), T = u(3); await q('insert into admins values ($1)', [A.id]);
+const env = { BUNNY_LIBRARY_ID: '77', BUNNY_API_KEY: 'k', BUNNY_TOKEN_KEY: 't' }, G = '11111111-1111-4111-8111-111111111111'; const calls = [];
+const http = async (url, o) => { calls.push([o.method, url]); return Response.json({ guid: G }); };
+const go = (user, op, b = {}, e = env) => run({ op, ...b }, { q, user, env: e, http, now: () => 1000 }); const no = (p, code) => assert.rejects(p, (x) => (assert.equal(x.message, code), true));
+for (const op of ['a_courses', 'a_lessons', 'a_course', 'a_publish', 'a_course_delete', 'a_upload', 'a_lesson', 'a_lesson_delete', 'a_order', 'a_access', 'a_students']) { await no(go(null, op, { id: G }), 'sign_in'); await no(go(S, op, { id: G }), 'admins_only'); }
+const jpg = Buffer.concat([Buffer.from([0xff, 0xd8]), Buffer.alloc(50)]).toString('base64'); const base = { title: 'كورس مدفوع', category: 'الإدارة', price: 500, cover: jpg };
+const { id: paid } = await go(A, 'a_course', base); const { id: free } = await go(A, 'a_course', { ...base, title: 'كورس مجاني', price: 0, cover: undefined });
+await no(go(A, 'a_course', { ...base, cover: Buffer.from('<svg>').toString('base64') }), 'bad_cover'); await no(go(A, 'a_course', { ...base, price: -1 }), 'bad_number');
+await no(go(A, 'a_publish', { id: paid, on: true }), 'no_lessons');
+const up = await go(A, 'a_upload', { title: 'درس' }); assert.equal(up.signature, createHash('sha256').update('77k' + up.expires + G).digest('hex')); await no(go(A, 'a_upload', { title: 'درس' }, {}), 'video_off');
+const { id: L1 } = await go(A, 'a_lesson', { course: paid, title: 'مقدمة', kind: 'youtube', ref: 'https://youtu.be/dQw4w9WgXcQ?t=3', preview: true }); const { id: L2 } = await go(A, 'a_lesson', { course: paid, title: 'الدرس ٢', kind: 'bunny', ref: G, minutes: 12 }); const { id: F1 } = await go(A, 'a_lesson', { course: free, title: 'مجاني', kind: 'bunny', ref: G });
+await no(go(A, 'a_lesson', { course: paid, title: 'x x', kind: 'youtube', ref: 'https://evil.com/dQw4w9WgXcQ' }), 'bad_video');
+await no(go(S, 'course', { id: paid }), 'not_found'); await no(go(S, 'watch', { id: L1 }), 'not_found'); assert.equal((await go(null, 'catalog')).courses.length, 0);
+await go(A, 'a_publish', { id: paid, on: true }); await go(A, 'a_publish', { id: free, on: true }); assert.equal((await go(null, 'catalog')).courses.length, 2);
+assert.match((await go(null, 'watch', { id: L1 })).url, /nocookie.com\/embed\/dQw4w9WgXcQ/); await no(go(null, 'watch', { id: L2 }), 'sign_in'); await no(go(S, 'watch', { id: L2 }), 'not_enrolled');
+await no(go(S, 'enroll', { id: paid }), 'consent'); await no(go(S, 'consent'), 'consent'); await go(S, 'consent', { agree: true }); await go(T, 'consent', { agree: true });
+assert.equal((await go(S, 'enroll', { id: paid })).status, 'pending'); await no(go(S, 'watch', { id: L2 }), 'not_enrolled'); await no(go(S, 'done', { id: L2, done: true }), 'not_enrolled');
+assert.equal((await go(S, 'enroll', { id: free })).status, 'active'); await go(S, 'watch', { id: F1 }); await go(S, 'done', { id: F1, done: true }); assert.equal((await go(S, 'mine')).courses.find((c) => c.id === free).done, 1);
+assert.equal((await go(A, 'a_courses')).pending.length, 1); await go(A, 'a_access', { user: S.id, course: paid, on: true }); assert.equal((await go(S, 'enroll', { id: paid })).status, 'active');
+const w = await go(S, 'watch', { id: L2 }); assert.ok(w.url.includes(`/77/${G}?token=${createHash('sha256').update('t' + G + 15400).digest('hex')}&expires=15400`)); await no(go(T, 'watch', { id: L2 }), 'not_enrolled');
+const c = await go(S, 'course', { id: paid }); assert.equal(c.open, true); assert.ok(!JSON.stringify(c).includes(G) && !JSON.stringify(c).includes('dQw4')); // روابط الفيديو لا تخرج مع القائمة
+await go(A, 'a_order', { id: paid, ids: [L2, L1] }); assert.equal((await go(S, 'course', { id: paid })).items[0].id, L2);
+await no(go(A, 'a_course_delete', { id: paid }), 'has_students'); calls.length = 0; await go(A, 'a_lesson_delete', { id: L2 }); assert.equal(calls.length, 0); await go(A, 'a_lesson_delete', { id: F1 }); assert.equal(calls[0][0], 'DELETE');
+await go(A, 'a_access', { user: S.id, course: paid, on: false }); assert.equal((await go(S, 'course', { id: paid })).open, false);
+assert.equal((await cover(q, paid))[0], 0xff); assert.equal(await cover(q, free), null); assert.equal(youtubeId('https://www.youtube.com/watch?a=1&v=dQw4w9WgXcQ'), 'dQw4w9WgXcQ'); await no(go(S, 'zzz'), 'bad_op');
+console.log('api ok');
