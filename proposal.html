@@ -7,6 +7,16 @@
 <meta name="theme-color" content="#153334">
 <link rel="apple-touch-icon" href="icon-192.png">
 <title>طلب عرض مؤسسي — إيرا لتطوير الأعمال</title>
+<meta name="description" content="اطلب عرضًا مؤسسيًا من إيرا للاستشارات أو التدريب، وتواصل مع الفريق عبر واتساب أو البريد الإلكتروني.">
+<link rel="canonical" href="https://erafordevelopment.com/proposal.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="إيرا لتطوير الأعمال">
+<meta property="og:title" content="طلب عرض مؤسسي — إيرا لتطوير الأعمال">
+<meta property="og:description" content="اطلب عرضًا مؤسسيًا من إيرا للاستشارات أو التدريب، وتواصل مع الفريق عبر واتساب أو البريد الإلكتروني.">
+<meta property="og:url" content="https://erafordevelopment.com/proposal.html">
+<meta property="og:image" content="https://erafordevelopment.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap');
   *{box-sizing:border-box}
@@ -19,13 +29,14 @@
   .fld input, .fld select, .fld textarea{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:8px;border:1px solid #E3DFD3;font-family:'Tajawal',sans-serif;font-size:14px;color:#1C2B2B;background:#fff}
   .msg{display:none;margin-top:14px;padding:14px;border-radius:8px;background:#EAF4EC;color:#1C6B33;font-size:13px;font-weight:700;text-align:center}
 </style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <div style="width:100%;max-width:100%;overflow-x:hidden">
 
-  <div style="display:flex;justify-content:space-between;align-items:center;padding:18px 60px;background:#153334;flex-wrap:wrap;gap:14px">
+  <div class="topbar" style="display:flex;justify-content:space-between;align-items:center;padding:18px 60px;background:#153334;flex-wrap:wrap;gap:14px">
     <div style="font-size:21px;font-weight:900;color:#fff">إيرا <span style="color:#C9973A">لتطوير الأعمال</span></div>
-    <div style="display:flex;gap:20px;flex-wrap:wrap">
+    <div class="topnav" style="display:flex;gap:20px;flex-wrap:wrap">
       <a class="navlink" href="index.html">الرئيسية</a>
       <a class="navlink" href="consulting.html">الاستشارات</a>
       <a class="navlink" href="programs.html">البرامج التدريبية</a>
@@ -46,26 +57,28 @@
     <div style="display:flex;gap:40px;flex-wrap:wrap;align-items:flex-start">
 
       <div style="flex:1 1 480px;min-width:0;background:#fff;border:1px solid #EDE9DD;border-radius:14px;padding:30px">
-        <form onsubmit="document.getElementById('okmsg').style.display='block';this.reset();return false;">
+        <form id="pform">
           <div style="display:flex;flex-direction:column;gap:16px">
-            <div class="fld"><label>اسم المؤسسة</label><input type="text" required placeholder="مثال: شركة ..."></div>
-            <div class="fld"><label>القطاع</label><input type="text" placeholder="مصرفي، صناعي، حكومي ..."></div>
-            <div class="fld"><label>الخدمة المطلوبة</label>
-              <select>
+            <div class="fld"><label for="f-org">اسم المؤسسة</label><input name="org" id="f-org" type="text" required placeholder="مثال: شركة ..."></div>
+            <div class="fld"><label for="f-sector">القطاع</label><input name="sector" id="f-sector" type="text" placeholder="مصرفي، صناعي، حكومي ..."></div>
+            <div class="fld"><label for="f-service">الخدمة المطلوبة</label>
+              <select name="service" id="f-service">
                 <option>استشارات مؤسسية</option>
                 <option>تدريب مؤسسي / أكاديمية إيرا</option>
                 <option>استشارات وتدريب معًا</option>
               </select>
             </div>
-            <div class="fld"><label>عدد المستفيدين (في حال التدريب)</label><input type="text" placeholder="مثال: 20 موظفًا"></div>
+            <div class="fld"><label for="f-count">عدد المستفيدين (في حال التدريب)</label><input name="count" id="f-count" type="text" placeholder="مثال: 20 موظفًا"></div>
             <div style="display:flex;gap:14px;flex-wrap:wrap">
-              <div class="fld" style="flex:1 1 200px"><label>اسم المسؤول</label><input type="text" required placeholder="الاسم بالكامل"></div>
-              <div class="fld" style="flex:1 1 200px"><label>البريد الإلكتروني</label><input type="email" required placeholder="name@company.com"></div>
+              <div class="fld" style="flex:1 1 200px"><label for="f-name">اسم المسؤول</label><input name="name" id="f-name" type="text" required placeholder="الاسم بالكامل"></div>
+              <div class="fld" style="flex:1 1 200px"><label for="f-email">البريد الإلكتروني</label><input name="email" id="f-email" type="email" required placeholder="name@company.com"></div>
             </div>
-            <div class="fld"><label>رقم الهاتف / واتساب</label><input type="text" placeholder="+20 1xx xxx xxxx"></div>
-            <div class="fld"><label>تفاصيل إضافية</label><textarea rows="4" placeholder="صف احتياج مؤسستكم باختصار"></textarea></div>
-            <button type="submit" style="display:block;width:100%;text-align:center;background:#C9973A;color:#153334;font-weight:700;padding:14px;border-radius:8px;font-size:14px;margin-top:6px;border:none;cursor:pointer;font-family:'Tajawal',sans-serif">إرسال الطلب</button>
-            <div id="okmsg" class="msg">تم استلام طلبكم، سيتواصل معكم فريق إيرا خلال يومي عمل.</div>
+            <div class="fld"><label for="f-phone">رقم الهاتف / واتساب</label><input name="phone" id="f-phone" type="tel" dir="ltr" placeholder="+20 1xx xxx xxxx"></div>
+            <div class="fld"><label for="f-details">تفاصيل إضافية</label><textarea name="details" id="f-details" rows="4" placeholder="صف احتياج مؤسستكم باختصار"></textarea></div>
+            <button type="submit" value="wa" style="display:block;width:100%;text-align:center;font-weight:700;padding:14px;border-radius:8px;font-size:15px;cursor:pointer;font-family:'Tajawal',sans-serif;background:#C9973A;color:#153334;margin-top:6px;border:none">إرسال عبر واتساب</button>
+            <button type="submit" value="mail" style="display:block;width:100%;text-align:center;font-weight:700;padding:14px;border-radius:8px;font-size:15px;cursor:pointer;font-family:'Tajawal',sans-serif;background:#fff;color:#153334;border:1px solid #153334">إرسال بالبريد الإلكتروني</button>
+            <div style="font-size:13px;color:#4A5858;line-height:1.8;text-align:center">سيفتح التطبيق برسالة جاهزة ببياناتكم، ولا يصلنا الطلب إلا بعد الضغط على «إرسال» داخله.</div>
+            <div id="okmsg" class="msg" role="status"></div>
           </div>
         </form>
       </div>
@@ -82,7 +95,7 @@
         </div>
         <div style="background:#153334;border-radius:12px;padding:22px 26px;border-inline-start:4px solid #C9973A">
           <div style="font-size:15px;font-weight:700;color:#C9973A;margin-bottom:10px">الفوترة والدفع</div>
-          <div style="font-size:13px;color:#D7E4E4;line-height:2">تتم فوترة العملاء المؤسسيين ودفع الاشتراكات عبر بوابتي Paymob وFawry، مع إمكانية التحويل البنكي المباشر حسب اتفاقية الخدمة.</div>
+          <div style="font-size:13px;color:#D7E4E4;line-height:2">يتم الدفع بالتحويل البنكي المباشر حسب اتفاقية الخدمة. والدفع الإلكتروني عبر Paymob وFawry قريبًا.</div>
         </div>
       </div>
 
@@ -94,6 +107,8 @@
   </div>
 
 </div>
+<script src="site.js"></script>
+<script src="proposal.js"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function () {

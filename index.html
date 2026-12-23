@@ -7,6 +7,16 @@
 <meta name="theme-color" content="#153334">
 <link rel="apple-touch-icon" href="icon-192.png">
 <title>إيرا لتطوير الأعمال</title>
+<meta name="description" content="إيرا لتطوير الأعمال: استشارات مؤسسية وتدريب وحلول تقنية مصرفية للشركات والجهات في مصر والوطن العربي.">
+<link rel="canonical" href="https://erafordevelopment.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="إيرا لتطوير الأعمال">
+<meta property="og:title" content="إيرا لتطوير الأعمال">
+<meta property="og:description" content="إيرا لتطوير الأعمال: استشارات مؤسسية وتدريب وحلول تقنية مصرفية للشركات والجهات في مصر والوطن العربي.">
+<meta property="og:url" content="https://erafordevelopment.com/">
+<meta property="og:image" content="https://erafordevelopment.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap');
   *{box-sizing:border-box}
@@ -20,13 +30,14 @@
   .row{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start}
   .badge{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;flex:0 0 auto}
 </style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <div style="width:100%;max-width:100%;overflow-x:hidden">
 
-  <div style="display:flex;justify-content:space-between;align-items:center;padding:18px 60px;background:#153334;flex-wrap:wrap;gap:14px">
+  <div class="topbar" style="display:flex;justify-content:space-between;align-items:center;padding:18px 60px;background:#153334;flex-wrap:wrap;gap:14px">
     <div style="font-size:21px;font-weight:900;color:#fff">إيرا <span style="color:#C9973A">لتطوير الأعمال</span></div>
-    <div style="display:flex;gap:20px;flex-wrap:wrap">
+    <div class="topnav" style="display:flex;gap:20px;flex-wrap:wrap">
       <a class="navlink active" href="index.html#home">الرئيسية</a>
       <a class="navlink" href="index.html#about">من نحن</a>
       <a class="navlink" href="consulting.html">الاستشارات</a>
@@ -232,11 +243,11 @@
       <div style="flex:1 1 440px;min-width:280px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
         <div style="background:#F1EEE6;border-radius:12px;padding:22px">
           <div style="font-size:12px;color:#7A8C8C;margin-bottom:8px">تليفون / واتساب</div>
-          <div style="font-size:14px;color:#153334;line-height:2;font-weight:700">+2 33672526<br>+2 010 9888 212<br>+2 010 9888 9485<br>+20 109 838 0421</div>
+          <div style="font-size:14px;color:#153334;line-height:2;font-weight:700"><a href="tel:+20233672526" dir="ltr" style="color:inherit">+2 33672526</a><br><span dir="ltr">+2 010 9888 212</span><br><a href="tel:+201098889485" dir="ltr" style="color:inherit">+2 010 9888 9485</a><br><a href="tel:+201098380421" dir="ltr" style="color:inherit">+20 109 838 0421</a></div>
         </div>
         <div style="background:#F1EEE6;border-radius:12px;padding:22px">
           <div style="font-size:12px;color:#7A8C8C;margin-bottom:8px">البريد الإلكتروني</div>
-          <div style="font-size:14px;color:#153334;font-weight:700;margin-bottom:14px">support@eradevelopment.net</div>
+          <div style="font-size:14px;color:#153334;font-weight:700;margin-bottom:14px"><a href="mailto:support@eradevelopment.net" style="color:inherit">support@eradevelopment.net</a></div>
           <div style="font-size:12px;color:#7A8C8C;margin-bottom:6px">العنوان</div>
           <div style="font-size:13px;color:#153334;line-height:1.8">14 شارع الأحرار، الدور الخامس، الدقي، الجيزة، مصر</div>
         </div>
@@ -262,6 +273,7 @@
   </div>
 
 </div>
+<script src="site.js"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function () {

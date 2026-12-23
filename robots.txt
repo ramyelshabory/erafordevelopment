@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://erafordevelopment.com/sitemap.xml
