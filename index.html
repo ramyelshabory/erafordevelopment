@@ -29,6 +29,12 @@
   .sec-title{font-size:28px;color:#153334;margin:0 0 16px;font-weight:900}
   .row{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start}
   .badge{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;flex:0 0 auto}
+  .hub a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid #2A5050;color:#fff}
+  .hub a:last-child{border-bottom:0}
+  .hub b{display:block;font-size:16px;font-weight:700;line-height:1.5}
+  .hub small{display:block;font-size:14px;color:#B9CCCC;line-height:1.7}
+  .hub i{font-style:normal;color:#C9973A;font-size:22px}
+  .hub a:hover b{color:#C9973A}
 </style>
 <link rel="stylesheet" href="site.css">
 </head>
@@ -61,26 +67,14 @@
         </div>
         <div style="display:flex;gap:14px;flex-wrap:wrap">
           <a href="proposal.html" style="display:inline-block;background:#C9973A;color:#153334;font-weight:700;padding:14px 30px;border-radius:8px;font-size:14px">اطلب عرضًا مؤسسيًا</a>
-          <a href="programs.html" style="display:inline-block;border:1px solid #4A6666;color:#D7E4E4;font-weight:700;padding:14px 30px;border-radius:8px;font-size:14px">استكشف برامجنا</a>
         </div>
       </div>
-      <div style="flex:1 1 360px;min-width:280px;background:#1C4446;border-radius:16px;padding:34px;border:1px solid #2A5050">
-        <div style="font-size:14px;color:#9FB3B3;margin-bottom:22px">حل متكامل في مكان واحد</div>
-        <div style="display:flex;flex-direction:column;gap:18px">
-          <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #2A5050;padding-bottom:16px">
-            <span style="color:#fff;font-size:15px">مجالات تدريبية</span><span style="color:#C9973A;font-size:22px;font-weight:900">13</span>
-          </div>
-          <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #2A5050;padding-bottom:16px">
-            <span style="color:#fff;font-size:15px">دبلومات مهنية</span><span style="color:#C9973A;font-size:22px;font-weight:900">4</span>
-          </div>
-          <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #2A5050;padding-bottom:16px">
-            <span style="color:#fff;font-size:15px">أسواق التنفيذ</span><span style="color:#C9973A;font-size:22px;font-weight:900">3</span>
-          </div>
-          <div style="display:flex;justify-content:space-between;align-items:center">
-            <span style="color:#fff;font-size:15px">منهجية العمل</span><span style="color:#C9973A;font-size:22px;font-weight:900">5 خطوات</span>
-          </div>
-        </div>
-      </div>
+      <nav class="hub" aria-label="خدمات إيرا" style="flex:1 1 360px;min-width:280px;background:#1C4446;border-radius:16px;padding:12px 28px;border:1px solid #2A5050">
+        <a href="consulting.html"><span><b>الاستشارات والخدمات المؤسسية</b><small>إعادة هيكلة، عمليات، دراسات جدوى، وجودة</small></span><i aria-hidden="true">←</i></a>
+        <a href="programs.html"><span><b>تعرّف على البرامج التدريبية لدينا</b><small>الدليل الكامل بالمدة والفئة المستهدفة</small></span><i aria-hidden="true">←</i></a>
+        <a href="academy.html"><span><b>أكاديمية إيرا</b><small>دبلومات مهنية للقادة والمؤسسات</small></span><i aria-hidden="true">←</i></a>
+        <a href="tech-services.html"><span><b>الخدمات التقنية والمصرفية</b><small>أنظمة مصرفية، ERP وCRM، وتقارير</small></span><i aria-hidden="true">←</i></a>
+      </nav>
     </div>
   </div>
 
@@ -89,7 +83,7 @@
       <div style="flex:1 1 440px;min-width:0">
         <div class="sec-eyebrow">من نحن</div>
         <h2 class="sec-title">شريك استشاري يركز على النمو والكفاءات</h2>
-        <p style="font-size:16px;line-height:2;color:#3A4A4A;max-width:560px">إيرا لتطوير الأعمال شركة استشارية متخصصة تعمل على تمكين القادة والمؤسسات عبر الاستشارات الفنية المتخصصة والإرشاد المهني، حيث نتبنى منهجية "الجراحة التنظيمية" لإزالة معوقات الأداء، مع توفير الدعم المصرفي الاستراتيجي واحتضان المشاريع الجديدة. ننقل خبراتنا الممتدة لعقد من الزمان إلى صلب هوية عملائنا، لنضمن لهم الريادة في صياغة المستقبل بدلًا من مجرد مواكبته.</p>
+        <p style="font-size:16px;line-height:2;color:#3A4A4A;max-width:560px">إيرا لتطوير الأعمال شركة متخصصة في الاستشارات والتدريب والحلول التقنية للمؤسسات. ننقل خبراتنا الممتدة لعقد من الزمان إلى صلب هوية عملائنا، لنضمن لهم الريادة في صياغة المستقبل بدلًا من مجرد مواكبته.</p>
       </div>
       <div style="flex:1 1 360px;min-width:280px;display:flex;flex-direction:column;gap:16px">
         <div style="background:#F1EEE6;border-radius:12px;padding:22px 26px;border-inline-start:4px solid #C9973A">
@@ -98,7 +92,7 @@
         </div>
         <div style="background:#153334;border-radius:12px;padding:22px 26px;border-inline-start:4px solid #C9973A">
           <div style="font-size:15px;font-weight:700;color:#C9973A;margin-bottom:6px">مهمتنا</div>
-          <div style="font-size:14px;color:#D7E4E4;line-height:1.85">تمكين القادة والمؤسسات عبر الاستشارات الفنية المتخصصة والإرشاد المهني، حيث نتبنى منهجية "الجراحة التنظيمية" لإزالة معوقات الأداء، مع توفير الدعم المصرفي الاستراتيجي واحتضان المشاريع الجديدة.</div>
+          <div style="font-size:14px;color:#D7E4E4;line-height:1.85">تمكين القادة والمؤسسات عبر الاستشارات الفنية المتخصصة والإرشاد المهني، وإزالة معوقات الأداء، مع توفير الدعم المصرفي الاستراتيجي واحتضان المشاريع الجديدة.</div>
         </div>
       </div>
     </div>
@@ -117,15 +111,11 @@
   <div style="padding:70px 60px;background:#F1EEE6">
     <div class="row" style="max-width:1200px;margin:0 auto">
       <div style="flex:1 1 440px;min-width:0">
-        <div class="sec-eyebrow">لماذا تختارنا</div>
-        <h2 class="sec-title" style="font-size:24px">نطاق عملنا ولماذا تختارنا</h2>
+        <h2 class="sec-title" style="font-size:24px">لماذا تختارنا</h2>
         <div style="display:flex;flex-direction:column;gap:12px;margin-top:18px">
           <div style="display:flex;align-items:center;gap:12px;font-size:15px;color:#2A3A3A"><span style="width:8px;height:8px;border-radius:50%;background:#C9973A;flex:0 0 auto"></span><span>خبرة عملية وليست نظرية فقط</span></div>
           <div style="display:flex;align-items:center;gap:12px;font-size:15px;color:#2A3A3A"><span style="width:8px;height:8px;border-radius:50%;background:#C9973A;flex:0 0 auto"></span><span>مدربون واستشاريون متخصصون</span></div>
           <div style="display:flex;align-items:center;gap:12px;font-size:15px;color:#2A3A3A"><span style="width:8px;height:8px;border-radius:50%;background:#C9973A;flex:0 0 auto"></span><span>حقائب تدريبية مصممة حسب احتياج شركتك وسوقك</span></div>
-          <div style="display:flex;align-items:center;gap:12px;font-size:15px;color:#2A3A3A"><span style="width:8px;height:8px;border-radius:50%;background:#C9973A;flex:0 0 auto"></span><span>تدريب حضوري أو عن بُعد أو مدمج</span></div>
-          <div style="display:flex;align-items:center;gap:12px;font-size:15px;color:#2A3A3A"><span style="width:8px;height:8px;border-radius:50%;background:#C9973A;flex:0 0 auto"></span><span>شهادات اجتياز معتمدة من إيرا</span></div>
-          <div style="display:flex;align-items:center;gap:12px;font-size:15px;color:#2A3A3A"><span style="width:8px;height:8px;border-radius:50%;background:#C9973A;flex:0 0 auto"></span><span>متابعة بعد التدريب وقياس الأثر</span></div>
         </div>
       </div>
       <div style="flex:1 1 360px;min-width:280px">
@@ -136,71 +126,6 @@
           <div style="background:#fff;border-radius:8px;padding:14px 18px;display:flex;gap:10px;align-items:baseline"><span style="font-weight:700;color:#153334;font-size:14px;white-space:nowrap">المشرق وشمال أفريقيا</span><span style="color:#7A8C8C;font-size:13px">برامج عن بُعد وحقائب تدريبية مخصصة</span></div>
           <div style="background:#fff;border-radius:8px;padding:14px 18px;display:flex;gap:10px;align-items:baseline"><span style="font-weight:700;color:#153334;font-size:14px;white-space:nowrap">لغة التدريب</span><span style="color:#7A8C8C;font-size:13px">عربي أو إنجليزي حسب سياق كل سوق</span></div>
         </div>
-      </div>
-    </div>
-  </div>
-
-  <div id="services" style="padding:76px 60px;max-width:1000px;margin:0 auto">
-    <div class="sec-eyebrow" style="text-align:center">خدماتنا</div>
-    <h2 class="sec-title" style="text-align:center">المنتجات والخدمات</h2>
-    <div style="display:flex;flex-direction:column;margin-top:30px">
-      <div style="display:flex;gap:22px;align-items:flex-start;padding:26px 0;border-bottom:1px solid #EDE9DD">
-        <div class="badge" style="background:#153334;color:#C9973A">1</div>
-        <div style="flex:1 1 auto;min-width:0"><div style="font-size:17px;font-weight:700;color:#153334;margin-bottom:6px">أكاديمية إيرا لتطوير الأعمال</div><div style="font-size:14px;color:#4A5858;line-height:1.85">برامج تدريبية ودبلومات مهنية مرنة مدعومة بالذكاء الاصطناعي، تشمل التدريب الصناعي والتقني وريادة الأعمال والمالية</div></div>
-      </div>
-      <div style="display:flex;gap:22px;align-items:flex-start;padding:26px 0;border-bottom:1px solid #EDE9DD">
-        <div class="badge" style="background:#153334;color:#C9973A">2</div>
-        <div style="flex:1 1 auto;min-width:0"><div style="font-size:17px;font-weight:700;color:#153334;margin-bottom:6px">الأنظمة المصرفية والتكنولوجيا المالية (FinTech)</div><div style="font-size:14px;color:#4A5858;line-height:1.85">دعم وإدارة الأنظمة المصرفية العالمية مثل IBM i وFinastra، وحلول المحافظ الرقمية والمدفوعات الإلكترونية (E-payments, Mobile Wallet) بالشراكة مع منصات مثل Fawry، إلى جانب التمكين المالي (Financial Inclusion) والتمويل الأصغر (Microfinance) وRegTech، مدعومة بالذكاء الاصطناعي</div></div>
-      </div>
-      <div style="display:flex;gap:22px;align-items:flex-start;padding:26px 0">
-        <div class="badge" style="background:#153334;color:#C9973A">3</div>
-        <div style="flex:1 1 auto;min-width:0"><div style="font-size:17px;font-weight:700;color:#153334;margin-bottom:6px">الاستشارات والخدمات المؤسسية</div><div style="font-size:14px;color:#4A5858;line-height:1.85">خدمات استشارية مالية وإدارية متكاملة لإعادة بناء الهياكل التنظيمية ورفع كفاءة الأداء المؤسسي</div></div>
-      </div>
-    </div>
-  </div>
-
-  <div style="padding:70px 60px;background:#F1EEE6">
-    <div class="sec-eyebrow" style="text-align:center">خدمات مؤسسية</div>
-    <h2 class="sec-title" style="text-align:center">الاستشارات والخدمات المؤسسية</h2>
-    <div style="max-width:1100px;margin:30px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px">
-      <div style="background:#fff;border-radius:10px;padding:20px"><div style="font-size:14px;font-weight:700;color:#153334;margin-bottom:6px">إعادة الهيكلة المؤسسية والنمو</div><div style="font-size:13px;color:#4A5858;line-height:1.8">بناء خطط نمو وتوسع، وتطوير الهيكل التنظيمي والمالي نحو نماذج مرنة ورشيقة</div></div>
-      <div style="background:#fff;border-radius:10px;padding:20px"><div style="font-size:14px;font-weight:700;color:#153334;margin-bottom:6px">هندسة العمليات والإجراءات</div><div style="font-size:13px;color:#4A5858;line-height:1.8">دمج حلول الذكاء الاصطناعي والأتمتة لتقليص الأخطاء ورفع الإنتاجية</div></div>
-      <div style="background:#fff;border-radius:10px;padding:20px"><div style="font-size:14px;font-weight:700;color:#153334;margin-bottom:6px">إدارة رأس المال البشري</div><div style="font-size:13px;color:#4A5858;line-height:1.8">تطوير المهارات القيادية والرقمية للكوادر وربط الحوافز بالأداء الفعلي</div></div>
-      <div style="background:#fff;border-radius:10px;padding:20px"><div style="font-size:14px;font-weight:700;color:#153334;margin-bottom:6px">دراسات الجدوى والسوق</div><div style="font-size:13px;color:#4A5858;line-height:1.8">دراسات اقتصادية وتسويقية وإعداد خطط الأعمال</div></div>
-      <div style="background:#fff;border-radius:10px;padding:20px"><div style="font-size:14px;font-weight:700;color:#153334;margin-bottom:6px">الجودة والتطوير المؤسسي</div><div style="font-size:13px;color:#4A5858;line-height:1.8">استشارات الجودة والتطوير المؤسسي ومرافقة مشروعات التحول الرقمي</div></div>
-      <div style="background:#fff;border-radius:10px;padding:20px"><div style="font-size:14px;font-weight:700;color:#153334;margin-bottom:6px">استشارات متعددة التخصصات</div><div style="font-size:13px;color:#4A5858;line-height:1.8">استشارات إدارية ومالية وتسويقية وتطوير أعمال وموارد بشرية</div></div>
-      <div style="background:#fff;border-radius:10px;padding:20px"><div style="font-size:14px;font-weight:700;color:#153334;margin-bottom:6px">المنصات والمحتوى التدريبي</div><div style="font-size:13px;color:#4A5858;line-height:1.8">إنشاء وإدارة المنصات التدريبية وإنتاج المحتوى التدريبي بصوره المختلفة</div></div>
-    </div>
-  </div>
-
-  <div id="academy" style="padding:76px 60px;max-width:1000px;margin:0 auto">
-    <div class="sec-eyebrow" style="text-align:center">أكاديمية إيرا</div>
-    <h2 class="sec-title" style="text-align:center">الطريق إلى المناصب القيادية</h2>
-    <div style="display:flex;flex-direction:column;gap:14px;margin-top:30px">
-      <div style="display:flex;gap:20px;align-items:flex-start;background:#153334;border-radius:12px;padding:24px"><div class="badge" style="background:#C9973A;color:#153334">1</div><div style="flex:1 1 auto;min-width:0"><div style="font-size:16px;font-weight:700;color:#C9973A;margin-bottom:6px">دبلوم تطوير الأعمال (PDBD)</div><div style="font-size:14px;color:#D7E4E4;line-height:1.85">دبلوم لإتقان هندسة السيادة السوقي والتفاوض الاستراتيجي رفيع المستوى للقادة الطامحين</div></div></div>
-      <div style="display:flex;gap:20px;align-items:flex-start;background:#153334;border-radius:12px;padding:24px"><div class="badge" style="background:#C9973A;color:#153334">2</div><div style="flex:1 1 auto;min-width:0"><div style="font-size:16px;font-weight:700;color:#C9973A;margin-bottom:6px">ريادة الأعمال وتأسيس المشاريع</div><div style="font-size:14px;color:#D7E4E4;line-height:1.85">المخطط التقني الكامل لتأسيس المشاريع، وهندسة هياكل الاستثمار المدعومة بالذكاء الاصطناعي</div></div></div>
-      <div style="display:flex;gap:20px;align-items:flex-start;background:#153334;border-radius:12px;padding:24px"><div class="badge" style="background:#C9973A;color:#153334">3</div><div style="flex:1 1 auto;min-width:0"><div style="font-size:16px;font-weight:700;color:#C9973A;margin-bottom:6px">المالية لغير الماليين</div><div style="font-size:14px;color:#D7E4E4;line-height:1.85">دبلومة تؤهل القادة لإدارة التخطيط التنبؤي وتحليل الاستثمار باحترافية ودقة متناهية</div></div></div>
-      <div style="display:flex;gap:20px;align-items:flex-start;background:#153334;border-radius:12px;padding:24px"><div class="badge" style="background:#C9973A;color:#153334">4</div><div style="flex:1 1 auto;min-width:0"><div style="font-size:16px;font-weight:700;color:#C9973A;margin-bottom:6px">هندسة إعادة الهيكلة والتحول الرقمي</div><div style="font-size:14px;color:#D7E4E4;line-height:1.85">إنقاذ وتوسيع نطاق المؤسسات في الأزمات والمراحل الانتقالية عبر خارطة تحول رقمي واضحة</div></div></div>
-    </div>
-  </div>
-
-  <div id="programs" style="padding:60px 60px;background:#F1EEE6;text-align:center">
-    <h2 class="sec-title" style="margin:0 0 20px">البرامج التدريبية</h2>
-    <a href="programs.html" style="display:inline-block;background:#C9973A;color:#153334;font-weight:700;padding:16px 32px;border-radius:8px;font-size:16px">تعرّف على البرامج التدريبية لدينا</a>
-  </div>
-
-  <div style="padding:76px 60px;max-width:1100px;margin:0 auto">
-    <div class="row">
-      <div style="flex:1 1 300px;min-width:0">
-        <div class="sec-eyebrow">التكنولوجيا</div>
-        <h2 class="sec-title" style="font-size:24px">ركائز إيرا التكنولوجية</h2>
-        <p style="font-size:14px;color:#7A8C8C;line-height:1.9;max-width:320px">تقنية وخبرة مصرفية تدعم التحول الرقمي للمؤسسات</p>
-      </div>
-      <div style="flex:2 1 500px;min-width:280px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
-        <div style="background:#F1EEE6;border-radius:10px;padding:20px"><div style="font-size:14px;font-weight:700;color:#153334;margin-bottom:6px">الأنظمة المصرفية العالمية</div><div style="font-size:12px;color:#4A5858;line-height:1.8">دعم وإدارة الأنظمة الأساسية مثل IBM i وFinastra وTemenos بأعلى معايير الأمان</div></div>
-        <div style="background:#F1EEE6;border-radius:10px;padding:20px"><div style="font-size:14px;font-weight:700;color:#153334;margin-bottom:6px">تطوير حلول مخصصة (DataSense)</div><div style="font-size:12px;color:#4A5858;line-height:1.8">منصة DataSense لتحويل البيانات الخام إلى لوحات ذكاء أعمال لحظية (Real-Time BI)، تمنح القيادات رؤى استراتيجية رباعية الأبعاد (4D) لاتخاذ قرارات استباقية</div></div>
-        <div style="background:#F1EEE6;border-radius:10px;padding:20px"><div style="font-size:14px;font-weight:700;color:#153334;margin-bottom:6px">التكامل المؤسسي الشامل</div><div style="font-size:12px;color:#4A5858;line-height:1.8">حلول ERP وCRM ومحافظ رقمية (Mobile Wallet)، تمنح القيادة رؤية شاملة وتحول التعقيد إلى محرك نمو</div></div>
-        <div style="background:#F1EEE6;border-radius:10px;padding:20px"><div style="font-size:14px;font-weight:700;color:#153334;margin-bottom:6px">بنية تحتية معززة بوكلاء الذكاء الاصطناعي (AI Agents)</div><div style="font-size:12px;color:#4A5858;line-height:1.8">بنية ذكية تتنبأ باحتياجات التشغيل وتؤتمت العمليات الإدارية المتكررة، لتركيز كفاءاتكم البشرية حصرًا على مهام النمو الاستراتيجي ذات القيمة المضافة</div></div>
       </div>
     </div>
   </div>
@@ -222,7 +147,6 @@
       <div style="flex:1 1 320px;min-width:0">
         <div class="sec-eyebrow">تواصل معنا</div>
         <h2 class="sec-title" style="font-size:26px">لنبدأ رحلة التطوير معًا</h2>
-        <p style="font-size:14px;color:#7A8C8C;line-height:1.9">تدريب • تأهيل • استشارات • تطوير</p>
         <p style="font-size:13px;color:#C9973A;font-weight:700;margin-top:10px">اشتراكات مؤسسية سنوية — للشركات والجهات الحكومية</p>
       </div>
       <div style="flex:1 1 440px;min-width:280px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
@@ -243,7 +167,6 @@
   <div style="padding:60px 60px;background:#F1EEE6;max-width:900px;margin:0 auto">
     <h2 class="sec-title" style="text-align:center">الأسئلة الشائعة</h2>
     <div style="display:flex;flex-direction:column;gap:12px;margin-top:20px">
-      <div style="background:#fff;border-radius:10px;padding:16px 20px"><div style="font-weight:700;color:#153334;font-size:14px;margin-bottom:6px">هل تقدّمون دورات مخصصة للمؤسسات؟</div><div style="font-size:13px;color:#4A5858">نعم، نصمّم برامج حسب احتياج كل مؤسسة في الإدارة والتقنية والتطوير المهني والبرمجة.</div></div>
       <div style="background:#fff;border-radius:10px;padding:16px 20px"><div style="font-weight:700;color:#153334;font-size:14px;margin-bottom:6px">هل الشهادات معتمدة؟</div><div style="font-size:13px;color:#4A5858">نعم، شهادات إيرا، وبعض البرامج بشهادات من جهات رسمية ودولية شريكة.</div></div>
       <div style="background:#fff;border-radius:10px;padding:16px 20px"><div style="font-weight:700;color:#153334;font-size:14px;margin-bottom:6px">هل التدريب متاح عن بُعد؟</div><div style="font-size:13px;color:#4A5858">نعم، نقدّم الدورات حضوريًا أو أونلاين مباشر أو تسجيلات ذاتية الوتيرة حسب ما يناسب فريقكم.</div></div>
     </div>
