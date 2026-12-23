@@ -2,6 +2,8 @@
   var WHATSAPP = '201098888212', EMAIL = 'support@eradevelopment.net';
   var form = document.getElementById('pform'), msg = document.getElementById('okmsg');
   var rows = [['org', 'المؤسسة'], ['sector', 'القطاع'], ['service', 'الخدمة'], ['count', 'عدد المستفيدين'], ['name', 'المسؤول'], ['email', 'البريد'], ['phone', 'الهاتف'], ['details', 'التفاصيل']];
+  var program = (new URLSearchParams(location.search).get('program') || '').slice(0, 200);
+  if (program) { form.elements.details.value = 'أرغب في معرفة سعر برنامج: ' + program; form.elements.service.selectedIndex = 1; }
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var mail = e.submitter && e.submitter.value === 'mail';
