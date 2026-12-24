@@ -67,7 +67,18 @@
       "permanent": true
     },
     {
-      "source": "/:p*",
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://erafordevelopment.com/",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
