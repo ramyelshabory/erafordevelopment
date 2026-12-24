@@ -1,4 +1,4 @@
-const CACHE = 'era-v5';
+const CACHE = 'era-v6';
 const CORE = ['./', './index.html', './academy.html', './consulting.html', './proposal.html', './portal.html', './programs.html', './tech-services.html', './site.css', './site.js', './proposal.js', './manifest.json', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE.map((u) => new Request(u, { cache: 'reload' })))).catch(() => {})); self.skipWaiting(); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
