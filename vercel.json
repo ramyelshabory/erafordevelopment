@@ -31,7 +31,7 @@
         }
       ],
       "destination": "https://erafordevelopment.com/programs.html",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/:p(finastra-products|temenos-t24|development|banking-e-services|fusion-crm-1|fusion-erp|datasense-reporting|ibm-i.*|security-.*|منتجات-تقنية|%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA-%D8%AA%D9%82%D9%86%D9%8A%D8%A9|خدمات-الدعم-الفني-1|%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%81%D9%86%D9%8A-1)",
@@ -42,7 +42,7 @@
         }
       ],
       "destination": "https://erafordevelopment.com/tech-services.html",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/:p(عن-ايرا|%D8%B9%D9%86-%D8%A7%D9%8A%D8%B1%D8%A7)",
@@ -53,7 +53,7 @@
         }
       ],
       "destination": "https://erafordevelopment.com/#about",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/:p(اتصل-بنا|%D8%A7%D8%AA%D8%B5%D9%84-%D8%A8%D9%86%D8%A7)",
@@ -64,7 +64,7 @@
         }
       ],
       "destination": "https://erafordevelopment.com/#contact",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/",
@@ -75,7 +75,7 @@
         }
       ],
       "destination": "https://erafordevelopment.com/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/(.*)",
@@ -86,7 +86,7 @@
         }
       ],
       "destination": "https://erafordevelopment.com/",
-      "permanent": true
+      "permanent": false
     }
   ]
 }
